@@ -2,6 +2,11 @@
 
 Record of structural and process changes.
 
+## 2026-12-29 — Service offering distinction
+- Commercial (GCs): Painting, drywall, metal stud framing, ACT.
+- Property Managers: One-stop maintenance (light bulb to full remodel) including electrical, plumbing, HVAC, painting, drywall, etc.
+- Documented in Workspace CONTEXT and both division CONTEXT files.
+
 ## 2026-12-29 — Division leadership
 - Dillon Reynolds: head of operations and sales for Property Management division
 - Dean Hardy: head of operations and sales for Commercial division
