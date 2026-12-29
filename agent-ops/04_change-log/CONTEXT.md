@@ -2,6 +2,9 @@
 
 Record of structural and process changes.
 
+## 2026-12-29 — PM job size guidance
+Documented typical ranges from Jobber data: small $150–$1,500, mid $2k–$12k, larger $12k–$40k. Most steady work $1k–$8k. Sales guidance added to PM operations CONTEXT.
+
 ## 2026-12-29 — PM process and margin
 - Margin target: above 30% gross profit
 - New lead handoff: Hayley = point of contact, Scott = Project Manager; Dillon always gives his personal number for concerns/questions
