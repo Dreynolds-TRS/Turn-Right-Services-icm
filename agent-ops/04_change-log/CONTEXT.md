@@ -2,6 +2,14 @@
 
 Record of structural and process changes.
 
+## 2026-12-29 — PM team roster documented
+- Dillon Reynolds: Head of Sales and Operations
+- Scott Bowden: Project Manager
+- Hayley Perterson: Office Manager & Coordinator
+- Colin Gould: Estimator & Quality Control
+- Jessica Reynolds: AR & AP
+- Field Techs: Ryan Norton, Jeff Radmond, Dakota Neznanski, Hugo Aguilar, Manny Bell
+
 ## 2026-12-29 — Service offering distinction
 - Commercial (GCs): Painting, drywall, metal stud framing, ACT.
 - Property Managers: One-stop maintenance (light bulb to full remodel) including electrical, plumbing, HVAC, painting, drywall, etc.
