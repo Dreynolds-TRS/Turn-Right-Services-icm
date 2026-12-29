@@ -2,6 +2,10 @@
 
 Record of structural and process changes.
 
+## 2026-12-29 — PM process and margin
+- Margin target: above 30% gross profit
+- New lead handoff: Hayley = point of contact, Scott = Project Manager; Dillon always gives his personal number for concerns/questions
+
 ## 2026-12-29 — PM team roster documented
 - Dillon Reynolds: Head of Sales and Operations
 - Scott Bowden: Project Manager
